@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Cairo+Play:wght@200..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Bungee&family=Cairo+Play:wght@200..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Quicksand:wght@300..700&display=swap');
+
+
+* {
+    padding: 0px;
+    margin: 0px;
+    background-color: #0534cf;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+/* Start Navpar */
+#nav .Navpar {
+    padding: 50px 20px 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav .Navpar .logo img {
+    width: 100px;
+    transition: 1s;
+}
+
+#nav .Navpar .logo img:hover {
+    width: 200px;
+    transform: rotate(-20deg);
+    transform:skewY(20deg);
+}
+
+#nav .Navpar .links a {
+    color: #f0f8ff;
+    text-decoration: none;
+    padding: 0px 20px;
+    transition:0.5s;
+    font-family: "Quicksand", sans-serif;
+}
+
+#nav .Navpar .links a:hover {
+    color: #ff0000;
+    text-decoration-line:overline;
+}
+/* End Navpar */
+
+/* Start Main */
+#main .main-grop {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 100px 0px 100px;
+}
+
+#main .Heading {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #f0f8ff;
+    font-family: "Quicksand", sans-serif;
+}
+
+#main .Heading span {
+    transition: 1s;
+    font-size: 60px;
+    width: 50px;
+}
+
+#main .Heading span:hover {
+    color: #ff0000;
+}
+
+#main .Heading h2 {
+    font-size: 25px;
+}
+
+#main .topic .Paragraph {
+    width: 50%;
+}
+
+#main .topic .Paragraph p {
+    color: #f0f8ff;
+    font-family: "Quicksand", sans-serif;
+    margin-bottom: 30px;
+}
+
+
+
+
+#main .button button {
+    width: 5px 10px;
+    background-color: #c1cada;
+    color: #0415ff;
+    border-radius: 30px;
+    padding: 10px;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    transition: all 0.2s;
+}
+
+#main .button button:hover {
+    width: 5px 10px;
+    background-color: #0415ff;
+    color: #c1cada;
+    border-radius: 30px;
+    padding: 10px;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+}
+
+#main .main-grop .img img {
+    width: 500px;
+    animation: animation1 1s ease-out;
+}
+
+#main .main-grop .icon {
+    margin-left: 3rem;
+}
+
+#main .main-grop .icon i {
+    color: #f0f8ff;
+    font-size: 40px;
+    margin: 30px 0px;
+}
+
+.continer img.pepsi5 {
+    display: block;
+    margin: auto;
+    width: 250px;
+    animation: animation2 0.5s ease-out;
+}
+/* End Main */
+/* Start animation */
+@keyframes animation1 {
+    0% {
+        transform: translateX(500px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes animation2 {
+    0% {
+        transform: translateY(500px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+/* End animation */
+
+/* Mobile */
+@media (max-width:600px) {
+/* Start Navpar */
+    #nav .Navpar {
+        padding: 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #nav .Navpar .logo img {
+        width: 100px;
+
+    }
+
+    #nav .Navpar .logo img:hover {
+        width: 100px;
+        transform: none;
+    }
+
+    #nav .Navpar .links {
+        margin-right: 30px;
+    }
+
+    #nav .Navpar .links a {
+        padding: 0px 10px 0px 0px;
+    }
+    /* End Navpar */
+    /* Start Main */
+    #main .main-grop {
+        display:block;
+        padding: 0px 30px;
+    }
+
+    #main .Heading {
+        text-align: center;
+    }
+
+    #main .topic .Paragraph {
+        width: 100%;
+        text-align: center;
+    }
+
+    #main .button button {
+        margin-left: 180px;
+    }
+
+    #main .main-grop .img img {
+        display: block;
+        margin: 0 auto;
+        width: 150px;
+    }
+
+    #main .main-grop .icon {
+        display: flex;
+        flex: content;
+        justify-content: space-between;
+        margin: auto;
+    }
+/* End Main */
+}
+
+/* Tablet */
+@media (min-width:601px) and (max-width:1050px) {
+    /* Start Navpar */
+    #nav .Navpar {
+        padding: 60px 50px 100px 90px;
+    }
+    /* End Navpar */
+    
+    /* Start Main */
+    #main .topic .Heading {
+        margin-top: 50px;
+    }
+
+    #main .topic .Paragraph {
+        width: 80%;
+    }
+
+    #main .main-grop .img img {
+        width: 300px;
+    }
+    /* End Main */
+
+    
+}
